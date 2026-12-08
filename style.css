@@ -1,0 +1,224 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Cabeçalho e menu */
+header {
+    background-color: #173b65;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #173b65;
+    margin-bottom: 15px;
+}
+
+/* Apresentação e pesquisa */
+.apresentacao {
+    background-color: #e0eaf6;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 10px;
+}
+
+.apresentacao p {
+    margin-bottom: 20px;
+}
+
+.apresentacao label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+#pesquisa {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Organização dos cards com Flexbox */
+.lista-cursos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1 1 280px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-top: 5px solid #2563a0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card h3 {
+    color: #173b65;
+}
+
+.card button {
+    margin-top: auto;
+}
+
+/* Formulário de interesse */
+#interesse {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #aab5c2;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: white;
+    color: #333;
+    width: 100%;
+}
+
+/* Botões */
+button {
+    background-color: #2563a0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #173b65;
+}
+
+form button {
+    align-self: flex-start;
+    margin-top: 10px;
+}
+
+/* Acessibilidade */
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+    outline: 3px solid #d97706;
+    outline-offset: 3px;
+}
+
+/* Mensagens do sistema */
+#mensagem,
+#mensagem-formulario {
+    font-weight: bold;
+}
+
+.sucesso {
+    color: #166534;
+}
+
+.erro {
+    color: #b91c1c;
+}
+
+/* Rodapé */
+footer {
+    background-color: #173b65;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .lista-cursos {
+        flex-direction: column;
+    }
+
+    .card {
+        flex: auto;
+    }
+
+    .apresentacao {
+        padding: 25px 15px;
+    }
+
+    form button {
+        width: 100%;
+    }
+}

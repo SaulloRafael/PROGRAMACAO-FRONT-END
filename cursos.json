@@ -1,0 +1,27 @@
+
+[
+    {
+        "id": 1,
+        "nome": "Engenharia Civil",
+        "descricao": "Aprenda a planejar, projetar e executar obras de construção civil e infraestrutura.",
+        "duracao": "5 anos",
+        "modalidade": "Presencial",
+        "tipo": "Bacharelado"
+    },
+    {
+        "id": 2,
+        "nome": "Administração",
+        "descricao": "Desenvolva conhecimentos em gestão de empresas, finanças, marketing e empreendedorismo.",
+        "duracao": "4 anos",
+        "modalidade": "Presencial",
+        "tipo": "Bacharelado"
+    },
+    {
+        "id": 3,
+        "nome": "Tecnologia da Informação",
+        "descricao": "Aprenda sobre programação, sistemas computacionais, redes e soluções tecnológicas.",
+        "duracao": "2,5 anos",
+        "modalidade": "EAD",
+        "tipo": "Tecnólogo"
+    }
+]

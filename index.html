@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto Educa+ | Consulta de Cursos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho e menu de navegação -->
+    <header id="inicio">
+        <h1>Instituto Educa+</h1>
+
+        <nav aria-label="Menu principal">
+            <a href="#inicio">Início</a>
+            <a href="#cursos">Cursos</a>
+            <a href="#interesse">Contato</a>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+
+        <!-- Seção de apresentação e pesquisa -->
+        <section class="apresentacao">
+            <h2>Encontre seu próximo curso</h2>
+            <p>Conheça nossas opções e invista no seu futuro.</p>
+
+            <label for="pesquisa">Pesquisar curso pelo nome</label>
+            <input type="search" id="pesquisa"
+                placeholder="Digite o nome do curso">
+        </section>
+
+        <!-- Seção de cursos -->
+        <section id="cursos">
+            <h2>Cursos disponíveis</h2>
+
+            <p id="mensagem" role="status"></p>
+
+            <div id="lista-cursos" class="lista-cursos">
+                <!-- Os cards serão inseridos pelo JavaScript -->
+            </div>
+        </section>
+
+        <!-- Formulário de interesse -->
+        <section id="interesse">
+            <h2>Formulário de interesse</h2>
+            <p>Preencha seus dados e indique o curso de seu interesse.</p>
+
+            <form id="formulario">
+                <label for="nome">Nome completo *</label>
+                <input type="text" id="nome" name="nome"
+                    autocomplete="name" required>
+
+                <label for="email">E-mail *</label>
+                <input type="email" id="email" name="email"
+                    autocomplete="email" required>
+
+                <label for="curso">Curso de interesse *</label>
+                <select id="curso" name="curso" required>
+                    <option value="">Selecione um curso</option>
+                </select>
+
+                <button type="submit">Enviar interesse</button>
+
+                <p id="mensagem-formulario" role="status"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>Instituto Educa+ - 2026</p>
+        <p>Projeto desenvolvido para fins acadêmicos.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
